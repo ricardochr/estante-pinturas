@@ -1,6 +1,6 @@
 # Catálogo de pinturas
 
-Total: **8965** pinturas · generado 2026-11-27
+Total: **8896** pinturas · generado 2026-11-30
 
 | Marca | Pinturas | Fuente |
 |---|---:|---|
@@ -13,9 +13,9 @@ Total: **8965** pinturas · generado 2026-11-27
 | Reaper | 438 | datos abiertos |
 | Foundry | 360 | datos abiertos |
 | Tamiya | 329 | datos abiertos |
-| Green Stuff World | 300 | tienda oficial + datos abiertos |
 | Ammo by Mig | 292 | datos abiertos |
-| Pro Acryl | 218 | tienda oficial + datos abiertos |
+| Pro Acryl | 230 | tienda oficial + datos abiertos |
+| Green Stuff World | 219 | tienda oficial + datos abiertos |
 | Mission Models | 201 | datos abiertos |
 | Duncan Rhodes | 180 | datos abiertos |
 | Warcolours | 178 | datos abiertos |
@@ -94,19 +94,16 @@ Total: **8965** pinturas · generado 2026-11-27
 
 ## Green Stuff World
 
-- Acrylic Colors: 130
+- Acrylic Colors: 104
 - Dipping Inks: 36
-- Effect Paints: 34
-- Metallic Colors: 32
+- Metallic Colors: 19
 - Chameleon Colorshift Metallic: 18
-- Fluor Colors: 15
-- Intensity Ink: 13
+- Intensity Ink: 12
+- Fluor Metallic: 9
 - Candy Ink Metallic: 8
 - Wash Ink: 8
 - Matt Surface: 4
-- Fluor Metallic: 1
 - Gloss Surface: 1
-- Pinturas con color estimado de la foto: 81
 
 ## Kaleido Colorworks
 
@@ -121,7 +118,7 @@ Total: **8965** pinturas · generado 2026-11-27
 
 - Pro Acryl: 66
 - Signature Series: 43
-- 1-Step: 25
+- 1-Step: 37
 - Expert Acrylics: 22
 - AMP Colors: 18
 - Prime: 14
@@ -130,7 +127,7 @@ Total: **8965** pinturas · generado 2026-11-27
 - Fluorescent: 6
 - Medium: 4
 - Wash: 3
-- Pinturas con color estimado de la foto: 165
+- Pinturas con color estimado de la foto: 177
 
 ## Scale75
 
@@ -208,5 +205,5 @@ Total: **8965** pinturas · generado 2026-11-27
 ## Calidad del color
 
 - Medido (datos abiertos o muestra oficial): 7138
-- Estimado de la foto del producto: 1649
-- Típico según el nombre (aproximado): 178
+- Estimado de la foto del producto: 1585
+- Típico según el nombre (aproximado): 173

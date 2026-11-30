@@ -1,13 +1,13 @@
 # Validación de colores
 
-Pinturas: 8965. Comparadas con paintdex y miniature-paints (ΔE2000).
+Pinturas: 8896. Comparadas con paintdex y miniature-paints (ΔE2000).
 
 | Estado | Pinturas |
 |---|---:|
 | Coincide con otra fuente (<10) | 1 |
 | Diferencia moderada (10–20) | 6 |
 | Se contradice (>20) | 8 |
-| Sin segunda fuente | 8937 |
+| Sin segunda fuente | 8868 |
 | Sin color | 13 |
 
 Color que contradice el nombre: 939
@@ -35,14 +35,14 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 | DSPIAE | 0 | 0 | 0 | 55 | 0 |
 | Duncan Rhodes | 0 | 0 | 0 | 180 | 0 |
 | Foundry | 0 | 0 | 0 | 360 | 0 |
-| Green Stuff World | 0 | 0 | 0 | 300 | 0 |
+| Green Stuff World | 0 | 0 | 0 | 219 | 0 |
 | Humbrol | 0 | 0 | 0 | 115 | 0 |
 | Kaleido Colorworks | 0 | 0 | 0 | 168 | 0 |
 | Kimera Kolors | 0 | 1 | 0 | 38 | 0 |
 | Mission Models | 0 | 0 | 0 | 201 | 0 |
 | Mr. Hobby | 0 | 0 | 0 | 668 | 0 |
 | P3 | 0 | 0 | 0 | 129 | 0 |
-| Pro Acryl | 0 | 0 | 0 | 218 | 0 |
+| Pro Acryl | 0 | 0 | 0 | 230 | 0 |
 | Reaper | 0 | 0 | 0 | 438 | 0 |
 | Scale75 | 0 | 0 | 0 | 557 | 0 |
 | Tamiya | 0 | 0 | 0 | 329 | 0 |

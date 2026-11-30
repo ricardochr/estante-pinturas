@@ -1,6 +1,6 @@
 # Validación de sets
 
-Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
+Sets publicados: 692 — ok 374, parcial 28, revisar 290. Descartados: 1322.
 
 ## Por revisar o parciales
 
@@ -165,9 +165,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - **Green Stuff World — WORLD Paint Set - NMM Steel and Silver** (6/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Green Stuff World — WORLD Paint Set - Turquoise** (6/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Green Stuff World — World Paint Set - Basic Colors 02** (6/?, www.tistaminis.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Green Stuff World — World Paint Set - Special Effects Vol. 2** (3/?, www.tistaminis.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Green Stuff World — World Slime Effects Paint Set** (6/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Green Stuff World — World Special Effects Mega Paint Set** (8/48, www.tistaminis.com): Anuncia 48 pinturas; solo se reconocieron 8
 - **Kaleido Colorworks — ASW-G-08 Gundam Barbatos Colors Bundle** (9/8, Tienda oficial): Anuncia 8 pinturas y se reconocieron 9: puede incluir alguna que no viene
 - **Kaleido Colorworks — ATM-09-DD Burglarydog Colors Bundle** (10/9, Tienda oficial): Anuncia 9 pinturas y se reconocieron 10: puede incluir alguna que no viene
 - **Kaleido Colorworks — GAT-04 Windam Colors Bundle** (10/4, Tienda oficial): Anuncia 4 pinturas y se reconocieron 10: puede incluir alguna que no viene
@@ -213,17 +210,12 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - **Scale75 — WAR TANKS STARTER SET** (5/9, Tienda oficial): Anuncia 9 pinturas; solo se reconocieron 5
 - **The Army Painter — Flexible Triad PLUS - Deep Green** (7/6, www.gapgames.com.au): Anuncia 6 pinturas y se reconocieron 7: puede incluir alguna que no viene
 - **The Army Painter — Flexible Triad PLUS - Ruddy Browns** (7/6, www.gapgames.com.au): Anuncia 6 pinturas y se reconocieron 7: puede incluir alguna que no viene
-- **The Army Painter — Flexible Triad Plus: Olive Greens** (7/6, www.goblingaming.co.uk): Anuncia 6 pinturas y se reconocieron 7: puede incluir alguna que no viene
-- **The Army Painter — Flexible Triad Plus: Yellows** (7/6, www.goblingaming.co.uk): Anuncia 6 pinturas y se reconocieron 7: puede incluir alguna que no viene
 - **The Army Painter — Historical: WWII British 8th Army Paint Set** (10/8, www.thecombatcompany.com): Anuncia 8 pinturas y se reconocieron 10: puede incluir alguna que no viene
 - **The Army Painter — Historical: WWII Soviet Union Paint Set** (18/20, www.thecombatcompany.com): Trae 20 pinturas; se reconocieron 18 (faltan 2 en el catálogo)
 - **The Army Painter — Imperial Fist Bundle (Sam Lenz)** (27/29, Tienda oficial): Trae 29 pinturas; se reconocieron 27 (faltan 2 en el catálogo)
-- **The Army Painter — John Blanche Volume 1 Paint Set** (9/10, www.goblingaming.co.uk): Trae 10 pinturas; se reconocieron 9 (faltan 1 en el catálogo)
-- **The Army Painter — John Blanche Volume 2 Paint Set** (8/2, www.goblingaming.co.uk): Anuncia 2 pinturas y se reconocieron 8: puede incluir alguna que no viene
 - **The Army Painter — John Blanche: Masterclass Volume 3 Paint Set** (4/3, www.thecombatcompany.com): Anuncia 3 pinturas y se reconocieron 4: puede incluir alguna que no viene
-- **The Army Painter — Speedpaint Marker Most Wanted Set** (20/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **The Army Painter — Speedpaint Metallics Paint Set 2.0** (10/?, www.thecombatcompany.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **The Army Painter — Speedpaint Metallics Set 2.0** (4/10, www.goblingaming.co.uk): Anuncia 10 pinturas; solo se reconocieron 4
+- **The Army Painter — The Army Painter Speedpaint Metallic Set 2.0 WP8062** (4/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **The Army Painter — The Army Painter World War II German Afrika Korps Paint Set WP8124P** (11/10, scalemodelshop.co.uk): Anuncia 10 pinturas y se reconocieron 11: puede incluir alguna que no viene
 - **The Army Painter — The Army Painter World War II Imperial Japanese Paint Set WP8125P** (19/20, scalemodelshop.co.uk): Trae 20 pinturas; se reconocieron 19 (faltan 1 en el catálogo)
 - **The Army Painter — WANDERING MONSTERS STARTER ROLE-PLAYING PAINT SET** (3/?, www.tistaminis.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
@@ -235,36 +227,23 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - **Vallejo — 74103 Fantasy Pro Crimson Red Set** (7/8, www.gapgames.com.au): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
 - **Vallejo — 8x Allied Tank Crew Uniforms Paint Set 70.126** (4/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — 8x Face & Skin Tones Paint Set 70.124** (3/8, scalemodelshop.co.uk): Anuncia 8 pinturas; solo se reconocieron 3
-- **Vallejo — AFV Army Olive Drab - Armour Paint Set** (5/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — AFV Dunkelgelb - Armour Paint Set** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — AFV Dunkelgrau - Armour Paint Set** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — AFV Russian Green - Armour Paint Set** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Advanced Paint Set - Game Colour** (16/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Basic Colors Paint Set - Model Air** (9/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — American Civil War Model Color Paint Set 70.256** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Basic Colors USA Set Model Color 70.140** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Basic Starter Case** (34/40, Tienda oficial): Trae 40 pinturas; se reconocieron 34 (faltan 6 en el catálogo)
-- **Vallejo — Black and White Paint Set - Model Colour** (5/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Blue Color Set** (4/2, Tienda oficial): Anuncia 2 pinturas y se reconocieron 4: puede incluir alguna que no viene
-- **Vallejo — British Caunter Colors 1940-41 Paint Set - Model Air** (5/41, www.goblingaming.co.uk): Anuncia 41 pinturas; solo se reconocieron 5
 - **Vallejo — British Infantry Napoleonic Wars Model Color Paint Set 70.163** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Cold War and Modern Russian Desert Pat Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Cold War and Modern Russian Green Pat Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Color Box 80x + Carry Case - Model Air** (80/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — D&D Prismatic Paint Basic Starter Case** (19/60, www.gapgames.com.au): Anuncia 60 pinturas; solo se reconocieron 19
 - **Vallejo — D&D Prismatic Paint Intermediate Case** (16/60, www.gapgames.com.au): Anuncia 60 pinturas; solo se reconocieron 16
-- **Vallejo — DAK Colors 1941-1944 Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Defenders of the Wild Paint Set - WizKids** (7/8, www.goblingaming.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
-- **Vallejo — Dust & Dirt Pigment Set - Vallejo** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Eccentric Colors The Shifters – Space Dust Set 77.091** (5/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Eccentric Colorshift "Galaxy Dust" set** (4/?, www.thecombatcompany.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Eccentric Colorshift "Magic Dust" set** (4/?, www.thecombatcompany.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Eccentric Colorshift "Space Dust" set** (5/?, www.thecombatcompany.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Face Painting Paint Set - Game Air** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Faces Painting Set Paint Set - Model Colour** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — French Camo Colors Paint Set 8x - Model Air** (8/4, www.goblingaming.co.uk): Anuncia 4 pinturas y se reconocieron 8: puede incluir alguna que no viene
+- **Vallejo — Elves & Gnomes Model Color Paint Set 70.242** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Fire Fury Model Color Paint Set 70.243** (6/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Folkestone Basics Model Color Paint Set 70.101** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — French Infantry Napoleonic Wars Model Color Paint Set 70.164** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Galaxy Dust Paint Set - Colour Shifters** (3/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Game Air  – Creative Full Collection** (59/51, Tienda oficial): Anuncia 51 pinturas y se reconocieron 59: puede incluir alguna que no viene
-- **Vallejo — Game Air - set Plastic Case 51 colours, 8 primers, 5 auxiliary** (20/51, www.gameology.com.au): Anuncia 51 pinturas; solo se reconocieron 20
 - **Vallejo — Game Colour - Cold Green Color Set** (4/10, www.gapgames.com.au): Anuncia 10 pinturas; solo se reconocieron 4
-- **Vallejo — Game Colour - Fairy Flesh 8 Colour Set** (7/8, www.gameology.com.au): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
 - **Vallejo — Game Colour - Game Colour Bundle 136 x** (98/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Game Colour - Purple Color Set** (3/10, www.gapgames.com.au): Anuncia 10 pinturas; solo se reconocieron 3
 - **Vallejo — Game Colour - Squidmar Miniatures - Dark Future Set** (9/12, www.gapgames.com.au): Trae 12 pinturas; se reconocieron 9 (faltan 3 en el catálogo)
@@ -274,24 +253,10 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - **Vallejo — Game Colour Green Colours** (4/10, www.gapgames.com.au): Anuncia 10 pinturas; solo se reconocieron 4
 - **Vallejo — Game Colour Leather** (4/10, www.gapgames.com.au): Anuncia 10 pinturas; solo se reconocieron 4
 - **Vallejo — German Fallschirmjager Early WWII Model Color Paint Set 70.185** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — IDF Army Colors 1957 - Present Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Imperial Japanese Army (IJA) Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Imperial Japanese Navy Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Ink Paint Set - Game Colour** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Intermediate Case** (27/40, Tienda oficial): Anuncia 40 pinturas; solo se reconocieron 27
-- **Vallejo — Intro Paint Set - Game Colour** (16/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Israeli AF 1967 to Present Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Italian WWII Camo Colors Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Kriegsmarine WWII German Color Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Luftwaffe Colors 1941 to end Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Luftwaffe Maritime & Tropical Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Luftwaffe Pre-War to 1941 Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Magic Dust Paint Set - Colour Shifters** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Malefic Flesh Paint Set - Fantasy Pro** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Mecha Color – Basic Case** (80/57, Tienda oficial): Anuncia 57 pinturas y se reconocieron 80: puede incluir alguna que no viene
+- **Vallejo — Medieval Colors Model Color Paint Set 70.142** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Mega Set** (72/48, Tienda oficial): Anuncia 48 pinturas y se reconocieron 72: puede incluir alguna que no viene
-- **Vallejo — Metallic Effects Paint Set - Model Air** (9/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Middle East Wars (1967-Pres) Paint Set - Model Air** (7/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Mode Air German/Allied WWII Colors Paint Set 71.190** (3/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 3
 - **Vallejo — Model Air Starter Set** (12/2, Tienda oficial): Anuncia 2 pinturas y se reconocieron 12: puede incluir alguna que no viene
 - **Vallejo — Model Colour - German Infantry WWII 6 Colour Set** (5/6, www.gapgames.com.au): Trae 6 pinturas; se reconocieron 5 (faltan 1 en el catálogo)
@@ -299,87 +264,57 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - **Vallejo — Model Colour - Winter Weathering By Chema Cabrero Effects 8 Colour Set** (5/8, www.gapgames.com.au): Anuncia 8 pinturas; solo se reconocieron 5
 - **Vallejo — Model Colour: Military Case (80 Colours)** (79/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Model Colour: Railroad Weathering by Chema Cabrero (8 Colours)** (6/8, www.gapgames.com.au): Trae 8 pinturas; se reconocieron 6 (faltan 2 en el catálogo)
-- **Vallejo — Mud & Sand Pigment Set - Vallejo** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — NCO US Infantry Europe 1944-45 Model Color Paint Set 70.244** (8/45, scalemodelshop.co.uk): Anuncia 45 pinturas; solo se reconocieron 8
+- **Vallejo — Naval (Steam Era) Model Color Paint Set 70.146** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — New Formula Vallejo Game Colour - Auxiliary Bundle (7 droppers)** (6/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — New Formula Vallejo Game Colour - Metallics Bundle (9 droppers)** (7/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — New Formula Vallejo Game Colour - Special FX Bundle (12 droppers)** (5/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — New Formula Vallejo Game Colour - Vallejo Xpress Color - New Colours Range Bundle (36 droppers)** (35/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — New Formula Vallejo Game Colour - Xpress Color Bundle (24 droppers)** (23/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Nuclear Submarines Paint Set 8x - Model Air** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — O-12 Model Color Paint Set 70.239** (8/12, scalemodelshop.co.uk): Anuncia 12 pinturas; solo se reconocieron 8
-- **Vallejo — Old & New Wood Effects Paint Set - Model Air** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Cold War & Modern Russian Desert Patterns 71.620** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Cold War & Modern Russian Green Patterns 71.621** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set French Camo Colors Pre-War & WWII 71.644** (8/4, scalemodelshop.co.uk): Anuncia 4 pinturas y se reconocieron 8: puede incluir alguna que no viene
+- **Vallejo — Paint Set Game Color Wash 72.190** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Italian WWII Regio Esercito Camo Colors 71.645** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Kriegsmarine WWII German 71.615** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Middle East Wars (1967s to Present) 71.619** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set Nuclear Submarines 71.611** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set RLM Colors 71.193** (9/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 9
+- **Vallejo — Paint Set Ruins & Rubble 71.214** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Russian Greens (1928s to Present) 71.613** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Star Fighters 71.612** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Titanic Colors 71.646** (4/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set USAF colors post WWII to present Aggressor Squadron (Part I) 71.616** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set USAF colors post WWII to present Aggressor Squadron (Part II) 71.617** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set USAF colors post WWII to present Aggressor Squadron (Part III) 71.618** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set WWII Allies [x16] 71.180** (10/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 10
 - **Vallejo — Paint Set WWII British Aircraft Colours RAF/FAA 71.189** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set WWII British Colors Africa 1939-1943 71.622** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set WWII British Colors UK/BEF/Europe 1939-1945 71.614** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set WWII German [x16] 71.179** (13/16, scalemodelshop.co.uk): Trae 16 pinturas; se reconocieron 13 (faltan 3 en el catálogo)
+- **Vallejo — Paint Set WWII US Army Europe & North Africa 1942-1945 71.625** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set WWII USMC Colors Green & Grey Patterns 1942-1945 71.623** (6/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set WWII USMC Colors Sand Patterns 1942-1945 71.624** (6/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set Weathering 71.194** (3/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 3
 - **Vallejo — Panoceania Model Color Paint Set 70.231** (7/8, scalemodelshop.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
 - **Vallejo — Pigments Set Rust & Corrosion 4 x** (4/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Pigments Set Soot & Ashes 4 x** (4/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Pigments Set Stone & Cement 4 x [73192]** (4/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Protectors of Virtue Paint Set - WizKids** (7/8, www.goblingaming.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
-- **Vallejo — RAF & FAA Air 1939 - 45 Paint Set - Model Air** (8/45, www.goblingaming.co.uk): Anuncia 45 pinturas; solo se reconocieron 8
-- **Vallejo — RAF & FAA Coastal 1939-45 Paint Set - Model Air** (8/45, www.goblingaming.co.uk): Anuncia 45 pinturas; solo se reconocieron 8
-- **Vallejo — RAF & FAA Day Fighter Pre War Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — RAF & FAA Fleet Air 1939-45 Paint Set - Model Air** (8/45, www.goblingaming.co.uk): Anuncia 45 pinturas; solo se reconocieron 8
-- **Vallejo — Recamouflage Colours Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Red Army Scout 1943-45 Model Color Paint Set 70.248** (8/45, scalemodelshop.co.uk): Anuncia 45 pinturas; solo se reconocieron 8
-- **Vallejo — Ruins and Rubble Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Russian Green Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Russian, Italian & Japanese Tank Crew Uniform Paint Set 70.127** (5/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Rust and Chipping Effects Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Rust, Stains and Streaking Set Paint Set - Model Colour** (7/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — SALE Wizkids Premium Paint Set by Vallejo: Champions of the Realm** (6/8, www.gapgames.com.au): Trae 8 pinturas; se reconocieron 6 (faltan 2 en el catálogo)
 - **Vallejo — Sci-Fi Paint Set** (11/12, Tienda oficial): Trae 12 pinturas; se reconocieron 11 (faltan 1 en el catálogo)
-- **Vallejo — Shadow warriors Paint Set - WizKids** (6/8, www.goblingaming.co.uk): Trae 8 pinturas; se reconocieron 6 (faltan 2 en el catálogo)
 - **Vallejo — Shasvastii Model Color Paint Set 70.241** (7/8, scalemodelshop.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
-- **Vallejo — Soviet AFV WWII Camo Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Soviet Air Force VVS 1941 - 43 Paint Set - Model Air** (7/43, www.goblingaming.co.uk): Anuncia 43 pinturas; solo se reconocieron 7
-- **Vallejo — Soviet Air Force VVS 1943 - 45 Paint Set - Model Air** (6/45, www.goblingaming.co.uk): Anuncia 45 pinturas; solo se reconocieron 6
-- **Vallejo — Soviet Air Force VVS Pre-War Paint Set - Model Air** (7/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Soviet Helicopters Post War Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Soviet MiG-29 Fulcrum 80's On Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Soviet Schemes Pt.I 1960-20 Paint Set - Model Air** (8/20, www.goblingaming.co.uk): Anuncia 20 pinturas; solo se reconocieron 8
-- **Vallejo — Soviet Silver Darts 1950-1980 Paint Set - Model Air** (7/8, www.goblingaming.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
-- **Vallejo — Soviet Su-25 Frogfoot 80's On Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Soviet Su-27 Flanker 80's On Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Space Dust Paint Set - Colour Shifters** (5/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Squidmar The Essentials Paint Set** (27/30, www.goblingaming.co.uk): Trae 30 pinturas; se reconocieron 27 (faltan 3 en el catálogo)
-- **Vallejo — Star Fighters Colours Paint Set 8x - Model Air** (7/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Titanic Colours Paint Set 8x - Model Air** (4/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Squidmar Colour The Essentials Paint Set (30 Colours) 74.303** (29/30, scalemodelshop.co.uk): Trae 30 pinturas; se reconocieron 29 (faltan 1 en el catálogo)
 - **Vallejo — True Metallic METAL SAPPHIRE BLUE PAINT SET** (3/4, www.tistaminis.com): Trae 4 pinturas; se reconocieron 3 (faltan 1 en el catálogo)
 - **Vallejo — True Metallic Metal Ancient Copper - 4 Colour Paint Set** (7/4, www.gapgames.com.au): Anuncia 4 pinturas y se reconocieron 7: puede incluir alguna que no viene
-- **Vallejo — US Air Corps ETO WWII Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — US Air Corps MTO WWII Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — US Air Corps Pacific WWII Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — US Army Europe & N.Africa Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — US MERDC Desert Colors Paint Set - Model Air** (6/12, www.goblingaming.co.uk): Anuncia 12 pinturas; solo se reconocieron 6
-- **Vallejo — US Modern Desert Colors Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — US Navy & USMC from 70's on Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USAAF Aircraft Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USAF "Gray Schemes" from 70's on Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USAF ''Aggressor'' (Part I) Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USAF ''Aggressor'' (Part II) Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USAF ''Aggressor'' (Part III) Paint Set - Model Air** (7/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USAF SEA South East Asia Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — USN Aircraft Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWII British Aircraft Colors RAF/FAA Paint Set - Model Air** (10/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWII British Colors Africa 1939-43 Paint Set - Model Air** (8/43, www.goblingaming.co.uk): Anuncia 43 pinturas; solo se reconocieron 8
-- **Vallejo — WWII British Colours 1939-1945 Paint Set - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWII RAF Day Fighters Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWII RAF Desert Paint Set 8x - Model Air** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — WWII US Tank Crew Model Color Paint Set 70.186** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWII USMC Colors Green/Grey Patterns Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWII USMC Colors Sand Patterns 1942-1945 Paint Set - Model Air** (6/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — WWII Wargames – Vehicles Basic Paint Set Paint Set 70.157** (6/2, scalemodelshop.co.uk): Anuncia 2 pinturas y se reconocieron 6: puede incluir alguna que no viene
-- **Vallejo — WWIII American Armour & Infantry - Vallejo Paint Set** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — WWIII British Armour & Infantry - Vallejo Paint Set** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — WWIII American Armour & Infantry Model Color Paint Set 70.220** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — WWIII East German Armour & Infantry Model Color Paint Set 70.224** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — WWIII NATO Armour & Infantry Model Color Paint Set 70.223** (6/3, scalemodelshop.co.uk): Anuncia 3 pinturas y se reconocieron 6: puede incluir alguna que no viene
-- **Vallejo — WWIII Soviet Armour & Infantry - Vallejo Paint Set** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
-- **Vallejo — Waffen SS Camouflage Paint Set - Model Colour** (8/?, www.goblingaming.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — WWIII Soviet Armour & Infantry Model Color Paint Set 70.221** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Waffen-SS Tank Crew, Kursk 1943 Model Color Paint Set 70.249** (8/3, scalemodelshop.co.uk): Anuncia 3 pinturas y se reconocieron 8: puede incluir alguna que no viene
 - **Vallejo — Wehrmacht Unteroffizier Early War Model Color Paint Set 70.246** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Wizkids Premium Paint Set by Vallejo: Arcane Elements** (3/8, www.gapgames.com.au): Anuncia 8 pinturas; solo se reconocieron 3
@@ -611,8 +546,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - AK Interactive — BARRELS & BOXES – SCENOGRAPHY WARGAME SET -100% POLYURETHANE RESIN COMPATIBLE WITH 30-35MM SCALE (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — BASIC COLORS: Shading & demotion set (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — BASIC DIRT EFFECTS WEATHERING SET (Tienda oficial): solo 0 pinturas reconocidas
-- AK Interactive — BASIC DRILL SET (Tienda oficial): solo 0 pinturas reconocidas
-- AK Interactive — BASIC FILE SET SMOOTH DOUBLE CUT (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — BASIC WEATHERING SET (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — BATHROOM FURNITURE – SCENOGRAPHY WARGAME SET – 100% POLYURETHANE RESIN COMPATIBLE WITH 30-35MM SCALE (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — BEGINNER SET (ZEP) – S05 (Tienda oficial): solo 0 pinturas reconocidas
@@ -671,7 +604,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - AK Interactive — GERMAN CAMOUFLAGE MASK / STENCIL SET 1:48 (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — German Army Dark Yellow 1943-1945 Colour Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - AK Interactive — German Army Pre-WWII Colour Set (www.thecombatcompany.com): solo 2 pinturas reconocidas
-- AK Interactive — German Sturmpanzer IV Brummbar Mid/Late Main Gun canvas cover  set (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — German Waffen Soldier 08/09 – German Waffen Soldier Execution Set (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — HEROES – PLAYMARKER SET (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — HEXAGONAL PUNCH AND DIE SET (Tienda oficial): solo 0 pinturas reconocidas
@@ -701,27 +633,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - AK Interactive — PRIMARY & SECONDARY SET – ARTISTIC DENSE ACRYLIC COLOR (Tienda oficial): solo 1 pinturas reconocidas
 - AK Interactive — PROPELLANT CAN ATTACHMENT SET (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — PUNCHING SHEET SET (Tienda oficial): solo 0 pinturas reconocidas
-- AK Interactive — Playmarkers: Clothes & Ornaments Set - AK Playmarkers (www.goblingaming.co.uk): solo 2 pinturas reconocidas
-- AK Interactive — Playmarkers: Full Metal Set - AK Playmarkers (www.goblingaming.co.uk): solo 2 pinturas reconocidas
-- AK Interactive — Playmarkers: Heroes Set - AK Playmarkers (www.goblingaming.co.uk): solo 2 pinturas reconocidas
-- AK Interactive — Playmarkers: Skeletons & Zombies Set - AK Playmarkers (www.goblingaming.co.uk): solo 2 pinturas reconocidas
-- AK Interactive — Playmarkers: Skin & Flesh Tones Set - AK Playmarkers (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- AK Interactive — Playmarkers: Special Box - AK Playmarkers (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- AK Interactive — Playmarkers: Viscera Set - AK Playmarkers (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- AK Interactive — Quick Markers: Dragons & Beasts Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Dwarfs Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Elves Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Goblins Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Humans Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Imperial Troopers Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Orcs Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Revenant Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Skeletons Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Special Box Full Range 34 Units (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Markers: Star Plague Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Paint Combo Set 100 - AK Quick Gen (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Paint Set 36 - AK Quick Gen (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- AK Interactive — Quick Paint Set 72 - AK Quick Gen (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - AK Interactive — RANGE AKAD 2 DELUXE EDITION BOXES (AKAD100 + AKAD110) >> FULL RANGE 36 COLORS << INCLUDE BOTH DELUXE EDITION BOXES (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — RED COLOR SET – ARTISTIC DENSE ACRYLIC COLOR (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — RIVET MARKING SET 1 (RECOMMENDED FOR 1:72 SCALE) (Tienda oficial): solo 0 pinturas reconocidas
@@ -745,7 +656,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - AK Interactive — SPECIAL BOX FULL RANGE THE INKS (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — SPECIAL BOX PLAYMARKERS (34 units) (Tienda oficial): solo 1 pinturas reconocidas
 - AK Interactive — SPECIAL BOX RC MARKERS – 34 units (Tienda oficial): solo 0 pinturas reconocidas
-- AK Interactive — Starter Combo Quick Markers + 3GEN Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - AK Interactive — T-34/85 Fac no.112 Mod.1945 Turret set (for Academy T-34/85 Factory No.112) (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — TACTICAL MARKINGS – RC MARKERS SET (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — TAMIYA CA CEMENT & PRIMER SET PP/PE/POM/EVA (Tienda oficial): solo 0 pinturas reconocidas
@@ -783,7 +693,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - AK Interactive — WWII US Navy ASW Aircraft Colors SET 3G (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - AK Interactive — WWII USAAF Aircraft Colors Vol.1 SET 3G (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - AK Interactive — WWII USAAF Aircraft Colors Vol.2 SET 3G (www.thecombatcompany.com): solo 0 pinturas reconocidas
-- AK Interactive — Winter Blue Soldiers Set - AK Quick Gen (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - AK Interactive — Wood Weathering Set (Tienda oficial): solo 0 pinturas reconocidas
 - Ammo by Mig — 1939-1944 German Standard Colours Set [15] Ammo A.MIG-7148 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Ammo by Mig — 1944-1945 German Standard Colors Set [11] Ammo A.MIG-7141 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
@@ -954,25 +863,15 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - Duncan Rhodes — Two Thin Coats - Dark Arts - Grimdark Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Duncan Rhodes — Two Thin Coats - Dark Arts - Grimdark Paint Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - Duncan Rhodes — Two Thin Coats - Wave 3 Bundle (60 Paints) (www.thecombatcompany.com): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Dipping Ink Mega Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Basic Opaque (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Basic Transparent (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Fluor (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Opaque Nature (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Sunset Opaque (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Transparent Fire (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Transparent Nature (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Acrylic Inks Set - Transparent Shades (x4) (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Basic Mega Paint Set - Vol. 1.0 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Chameleon Acrylic Paint Set 1 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Chameleon Acrylic Paint Set 2 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Chameleon Acrylic Paint Set 3 (Tienda oficial): solo 0 pinturas reconocidas
 - Green Stuff World — GREEN STUFF WORLD Basic Mega Paint Set - Vol. 1.0 (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Green Stuff World — GREEN STUFF WORLD Liquid Pigments Paint Set - Dust (Box x6) (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Green Stuff World — GREEN STUFF WORLD Paint Set Metal Filters - Interference Colours (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Green Stuff World — Green Stuff World	Refillable paint pen 0.5 (pack x6) (www.tistaminis.com): solo 0 pinturas reconocidas
 - Green Stuff World — Green Stuff World	Refillable paint pen 0.7 (pack x6) (www.tistaminis.com): solo 0 pinturas reconocidas
-- Green Stuff World — Green Stuff World Paint Set - Special Effects Vol. 1 (www.tistaminis.com): solo 1 pinturas reconocidas
+- Green Stuff World — Green Stuff World Paint Set - Special Effects Vol. 1 (www.tistaminis.com): solo 0 pinturas reconocidas
+- Green Stuff World — Green Stuff World Paint Set - Special Effects Vol. 2 (www.tistaminis.com): solo 0 pinturas reconocidas
+- Green Stuff World — Green Stuff World Slime Effects Paint Set (scalemodelshop.co.uk): solo 0 pinturas reconocidas
+- Green Stuff World — Green Stuff World Special Effects Mega Paint Set (www.tistaminis.com): solo 1 pinturas reconocidas
 - Green Stuff World — Green Stuff World – Dipping Collection Paint Set 1 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Green Stuff World — Green Stuff World – Dipping Collection Paint Set 2 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Green Stuff World — Green Stuff World – Dipping Collection Paint Set 3 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
@@ -984,69 +883,7 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - Green Stuff World — GreenStuffWorld Natural Earth Pigments Set No. 1 11281 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Green Stuff World — GreenStuffWorld Natural Earth Pigments Set No. 2 11282 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Green Stuff World — GreenStuffWorld Natural Earth Pigments Set No. 3 11283 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
-- Green Stuff World — GreenStuffWorld Vivid Metallic Paints Set 10132 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
-- Green Stuff World — Liquid Pigments Set - Dust (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Liquid Pigments Set - Earth (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Liquid Pigments Set - Rust (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Mega Paint Set - Vol. 2.0 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Metallic Paints Set - Colours (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Metallic Paints Set - Gold (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Metallic Paints Set - Silver (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Metallics Mega Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Opaque Paint Set - Cold Colours (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Opaque Paint Set - Flesh Colours (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Opaque Paint Set - Green Colours (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Opaque Paint Set - Warm Colours (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Carry Case 60 colors (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Ancestral Machines (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Basic Colors 02 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Basics 01 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Black and White (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Blood Moon (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Bones (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Bright Green (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - CHROME (Tienda oficial): solo 1 pinturas reconocidas
-- Green Stuff World — Paint Set - Chaotic Soldiers (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Darth Purple (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Desert Mysteries (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Dipping collection 01 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Evil Pink (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Faded Green (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Flaming Orange (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Flesh Tones (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Hammer Legion (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Leather Brown (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Malefic Skin (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Misty Blue (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - NMM Copper (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - NMM Gold (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - NMM Steel and Silver (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Orcs and Goblins (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Pastel Colors (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Pestilence (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Pure Blue (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Rock & Stone (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Savage Reptiles (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Skulls & Blood (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Special Effects Vol. 1 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Special Effects Vol. 2 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Spectral Army (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Turquoise (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Undead (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Vicious (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - WOOD n BARK (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Paint Set - Warp Sorcery (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Set Metal Filters - Interference Colours (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Set x6 Intensity Inks - Set 1 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Set x6 Intensity Inks - Set 2 (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Set x8 Acrylic Candy Ink Paints (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Set x8 Acrylic Wash Ink Paints (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Set x8 Fluor Paints (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Slime Effects Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Special Effects Mega Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Starter Mega Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Vivid Metallic Paints Set (Tienda oficial): solo 0 pinturas reconocidas
-- Green Stuff World — Water soluble patina set (Tienda oficial): solo 0 pinturas reconocidas
+- Green Stuff World — GreenStuffWorld Vivid Metallic Paints Set 10132 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Humbrol — Humbrol Acrylic Landscape Paint Set AB9061 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Humbrol — NHS Charities Together Rainbow Colour Set Humbrol DB9061 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Kaleido Colorworks — 0.28mm Upgrade Pack for Swallowtail (Tienda oficial): solo 0 pinturas reconocidas
@@ -1309,7 +1146,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - The Army Painter — Infinity: O-12 Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Infinity: PanOceania Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Infinity: Yu Jing Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — John Blanche Volume 3 Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — John Blanche: Masterclass Volume 1 Paint Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - The Army Painter — John Blanche: Masterclass Volume 2 Paint Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - The Army Painter — John Blanche: The Full Masterclass Collection (Tienda oficial): solo 0 pinturas reconocidas
@@ -1327,24 +1163,17 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - The Army Painter — Slapchop Bundle (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Space Wolves Bundle (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Complete Set 2.0 (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Speedpaint Complete Set 2.0 (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- The Army Painter — Speedpaint Marker Mega Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- The Army Painter — Speedpaint Marker Starter Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Marker: Carry Case (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Marker: Expansion Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Marker: Mega Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Marker: Metallics Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Marker: Most Wanted Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Speedpaint Mega Set 1.0 (www.goblingaming.co.uk): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint Mega Set 2.0 (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Speedpaint Mega Set 2.0 (www.goblingaming.co.uk): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint Mega Set 2.0 (www.thecombatcompany.com): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint Metallics Set 2.0 (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Most Wanted Set 2.0 (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Speedpaint Most Wanted Set 2.0 (www.goblingaming.co.uk): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint Most Wanted Set 2.0 (www.thecombatcompany.com): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint Starter Set 2.0 (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Speedpaint Starter Set 2.0 (www.goblingaming.co.uk): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint Starter Set 2.0 (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - The Army Painter — Speedpaint Wargamers Mega Paint Set 2.0 (Tienda oficial): solo 1 pinturas reconocidas
 - The Army Painter — Speedpaint: Mega Paint Set (Tienda oficial): solo 0 pinturas reconocidas
@@ -1406,25 +1235,15 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - The Army Painter — WARPAINTS: FANATIC WASHES PAINT SET (www.tistaminis.com): solo 2 pinturas reconocidas
 - The Army Painter — Wargamers Complete Upgrade Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Air Complete Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Air Complete Set - The Army Painter (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Air Mega Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Air Mega Set - The Army Painter (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Air Most Wanted Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Air Most Wanted Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Air Starter Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Air Starter Set - The Army Painter (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Fanatic Mega Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Mega Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Fanatic Metallics Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Metallics Paint Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Fanatic Most Wanted Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Most Wanted Set (Tienda oficial): solo 1 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Resupply Pack (Tienda oficial): solo 2 pinturas reconocidas
-- The Army Painter — Warpaints Fanatic Starter Set (www.goblingaming.co.uk): solo 1 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Starter Set (www.thecombatcompany.com): solo 1 pinturas reconocidas
-- The Army Painter — Warpaints Fanatic Wargamers Paint Set (www.goblingaming.co.uk): solo 2 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Wargamers Paint Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints Fanatic Washes Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic Washes Paint Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic: Complete Bundle - One bundle. Every Warpaints Fanatic colour. (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Fanatic: Mega Set (Tienda oficial): solo 0 pinturas reconocidas
@@ -1436,12 +1255,8 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - The Army Painter — Warpaints Fanatic: Washes Paint Set (Tienda oficial): solo 2 pinturas reconocidas
 - The Army Painter — Warpaints Metallics: Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints: Mega Paint Set (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Warpaints: Skin Tones Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints: Starter Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — World Eaters Bundle (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — World War II American Paint Set - Warpaints Fanatic (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- The Army Painter — World War II British Paint Set - Warpaints Fanatic (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- The Army Painter — World War II German Paint Set - Warpaints Fanatic (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - The Army Painter — Zombicide 2nd Edition Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Zombicide Black Plague Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — 3D Glasses Full Case (6 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
@@ -1632,25 +1447,15 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - Turbo Dork — Wavelength Half Case (3 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — ZeniShift Starter Set (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — ZeniShift Starter Set (1 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
-- Vallejo — AFV German Afrika Korps 1942/44 (DaK) - Armour Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Allied jerrycan set (Tienda oficial): solo 0 pinturas reconocidas
-- Vallejo — Basic Range Paint Set - Model Air (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Complete nozzle set, nozzle cap and needle 0.2 (Tienda oficial): solo 0 pinturas reconocidas
 - Vallejo — Complete nozzle set, nozzle cap and needle 0.3 (Tienda oficial): solo 0 pinturas reconocidas
 - Vallejo — Complete nozzle set, nozzle cap and needle 0.5 (Tienda oficial): solo 0 pinturas reconocidas
-- Vallejo — Crimson Red Paint Set 8x - Fantasy Pro (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Detail – Definition Set (Tienda oficial): solo 0 pinturas reconocidas
 - Vallejo — Detail – Design Set (Tienda oficial): solo 0 pinturas reconocidas
-- Vallejo — German Camouflage 1943/1944 6x8ml - Armour Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — German jerrycan set (Tienda oficial): solo 0 pinturas reconocidas
-- Vallejo — Hobby Range Carry Case - Model Colour (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — IDF jerrycan set (Tienda oficial): solo 0 pinturas reconocidas
-- Vallejo — Imperial Purple Paint Set 8x - Fantasy Pro (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Metal Color Liquid Gold Set (4) (www.goblingaming.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Metallic Colors Paint Set - Model Air (www.goblingaming.co.uk): solo 0 pinturas reconocidas
-- Vallejo — Military Range Paint Set - Model Colour (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Model Air WWII Allied Colour Set - 16pcs (runout) (www.thecombatcompany.com): solo 0 pinturas reconocidas
-- Vallejo — NATO Camouflage 6x8ml - Armour Paint Set (www.goblingaming.co.uk): solo 0 pinturas reconocidas
 - Vallejo — New Formula Vallejo Game Colour 18ml - Ink Bundle (12 droppers) (www.gapgames.com.au): solo 2 pinturas reconocidas
 - Vallejo — O-rings set for the Innovator model (Tienda oficial): solo 0 pinturas reconocidas
 - Vallejo — Panzerfaust 60 m set (Tienda oficial): solo 0 pinturas reconocidas
@@ -1719,7 +1524,6 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - Vallejo — Vallejo German Infantry Paint Set 70.154 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Infantry Basic Paint Set 70.156 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Infinity O-12 Exclusive Miniature 8 Colour Acrylic Paint Set [70239] (www.gapgames.com.au): solo 0 pinturas reconocidas
-- Vallejo — Vallejo Mecha Color Complete Set 17ml (www.goblingaming.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Metal Color Set – Jet Exhaust 77.602 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Metal Color Set – Metallic Panel 77.601 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Metal Colour - Aluminium Dope 4 Colour Acrylic Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
@@ -1843,4 +1647,3 @@ Sets publicados: 785 — ok 402, parcial 34, revisar 349. Descartados: 1454.
 - Vallejo — Vallejo Xpress Color Starter Set (www.gameology.com.au): solo 0 pinturas reconocidas
 - Vallejo — Wizkids Premium Paint Set by Vallejo: Basic Starter Case (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Vallejo — Wizkids Premium Paint Set by Vallejo: Intermediate Case (www.gapgames.com.au): solo 0 pinturas reconocidas
-- Vallejo — World of Tanks Miniatures Game Paint Set (www.goblingaming.co.uk): solo 1 pinturas reconocidas
