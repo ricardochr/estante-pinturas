@@ -1,19 +1,19 @@
 # Validación de colores
 
-Pinturas: 8896. Comparadas con paintdex y miniature-paints (ΔE2000).
+Pinturas: 8362. Comparadas con paintdex y miniature-paints (ΔE2000).
 
 | Estado | Pinturas |
 |---|---:|
-| Coincide con otra fuente (<10) | 1 |
-| Diferencia moderada (10–20) | 6 |
-| Se contradice (>20) | 8 |
-| Sin segunda fuente | 8868 |
-| Sin color | 13 |
+| Coincide con otra fuente (<10) | 19 |
+| Diferencia moderada (10–20) | 24 |
+| Se contradice (>20) | 10 |
+| Sin segunda fuente | 8308 |
+| Sin color | 1 |
 
-Color que contradice el nombre: 939
+Color que contradice el nombre: 901
 No se parece a ninguna fuente: 0
 Marcadas como dudosas en la app: 0
-Estimaciones reemplazadas por una medición de los datos abiertos: 4
+Estimaciones reemplazadas por una medición de los datos abiertos: 1
 Conservadas porque encajan con su nombre y la única fuente en contra no: 0
 Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente sí: 0
 
@@ -28,9 +28,9 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 
 | Marca | Coincide | Moderada | Contradice | Sin 2.ª fuente | Sin color |
 |---|---:|---:|---:|---:|---:|
-| AK Interactive | 0 | 0 | 0 | 1652 | 1 |
+| AK Interactive | 0 | 0 | 0 | 1653 | 1 |
 | Ammo by Mig | 0 | 0 | 0 | 292 | 0 |
-| Citadel | 0 | 4 | 8 | 596 | 0 |
+| Citadel | 18 | 22 | 10 | 582 | 0 |
 | Coat d'Arms | 0 | 0 | 0 | 157 | 0 |
 | DSPIAE | 0 | 0 | 0 | 55 | 0 |
 | Duncan Rhodes | 0 | 0 | 0 | 180 | 0 |
@@ -46,9 +46,9 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 | Reaper | 0 | 0 | 0 | 438 | 0 |
 | Scale75 | 0 | 0 | 0 | 557 | 0 |
 | Tamiya | 0 | 0 | 0 | 329 | 0 |
-| The Army Painter | 0 | 0 | 0 | 784 | 0 |
+| The Army Painter | 0 | 0 | 0 | 783 | 0 |
 | Turbo Dork | 0 | 0 | 0 | 40 | 0 |
-| Vallejo | 1 | 1 | 0 | 1482 | 12 |
+| Vallejo | 1 | 1 | 0 | 936 | 0 |
 | Warcolours | 0 | 0 | 0 | 178 | 0 |
 
 ## Se contradicen (las 200 peores)
@@ -59,7 +59,9 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 - **Citadel — Reikland Fleshshade** (s/c, Shade): catálogo #7E3226 · paintdex #7E3226, miniature-paints #BE9A80 · ΔE 37
 - **Citadel — Athonian Camoshade** (s/c, Shade): catálogo #485F2B · paintdex #485F2B, miniature-paints #B6B788 · ΔE 34
 - **Citadel — Carroburg Crimson** (s/c, Shade): catálogo #752455 · paintdex #752455, miniature-paints #BE80A4 · ΔE 31
+- **Citadel — Nazdreg Yellow** (s/c, Contrast): catálogo #BA782F · paintdex #BA782F, miniature-paints #6C4C00 · ΔE 22
 - **Citadel — Biel-Tan Green** (s/c, Shade): catálogo #336F47 · paintdex #336F47, miniature-paints #7DA57A · ΔE 22
+- **Citadel — Aethermatic Blue** (s/c, Contrast): catálogo #5DB0A6 · paintdex #5DB0A6, miniature-paints #1C7E92 · ΔE 20
 - **Citadel — Druchii Violet** (s/c, Shade): catálogo #542B66 · paintdex #542B66, miniature-paints #8F6592 · ΔE 20
 
 ## Color que contradice el nombre
@@ -218,17 +220,14 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 - Citadel — Screamer Pink (s/c): #7A0E44
 - Citadel — Stegadon Scale Green (s/c): #06455D
 - Citadel — Warplock Bronze (s/c): #B36E4F
-- Citadel — Akhelian Green (s/c): #004F63
-- Citadel — Dark Angels Green (s/c): #3A8A3A
-- Citadel — Darkoath Flesh (s/c): #98615B
-- Citadel — Fyreslayer Flesh (s/c): #724E3C
-- Citadel — Gryph-Charger Grey (s/c): #25698A
-- Citadel — Leviadon Blue (s/c): #2A5AB0
-- Citadel — Nazdreg Yellow (s/c): #6C4C00
-- Citadel — Plaguebearer Flesh (s/c): #718025
-- Citadel — Space Wolves Grey (s/c): #1F486B
-- Citadel — Terradon Turquoise (s/c): #005862
-- Citadel — Volupus Pink (s/c): #60001C
+- Citadel — Aethermatic Blue (s/c): #5DB0A6
+- Citadel — Akhelian Green (s/c): #006A7A
+- Citadel — Apothecary White (s/c): #969C9A
+- Citadel — Doomfire Magenta (s/c): #BD1A4A
+- Citadel — Gutrippa Flesh (s/c): #99A554
+- Citadel — Magos Purple (s/c): #834667
+- Citadel — Plaguebearer Flesh (s/c): #B6A555
+- Citadel — Volupus Pink (s/c): #A72E64
 - Citadel — Thunderhawk Blue (s/c): #396A70
 - Citadel — Underhive Ash (s/c): #BCBB7E
 - Citadel — Bronzed Flesh (s/c): #EC9A36
@@ -364,3 +363,6 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 - Foundry — German Splinter Green Shade (84A): #4F5950
 - Foundry — German Splinter Tan (85B): #7F7865
 - Foundry — German Splinter Tan Shade (85A): #666352
+- Foundry — Leather & Metal Washes (47B): #B6A18E
+- Foundry — Leather & Metal Washes Shade (47A): #DDBA9E
+- Foundry — Musket Stock Brown Shade (72A): #2C1F26
