@@ -532,6 +532,7 @@ fun EntrySheet(
                 }
             }
             if (bslCatalog != null) BslSection(paint, bslCatalog, inventory, onOpenSimilar)
+            if (bslCatalog != null) EquivalenceSection(paint, bslCatalog, inventory, onOpenSimilar)
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Botes", Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
                 QtyStepper(qty, onMinus = { if (qty > 0) qty-- }, onPlus = { qty++ })
