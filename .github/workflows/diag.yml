@@ -7,4 +7,4 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: bash tools/diag/vallejo_pdfs.sh && pip install -q pymupdf && python3 tools/diag/vallejo_extract.py
+      - run: python3 tools/diag/vallejo_probe.py

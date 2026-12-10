@@ -1,25 +1,23 @@
-import base64, glob, re, sys
-import fitz
-CODE = re.compile(r"\b(7\d)\.(\d{3})\b")
-for f in sorted(glob.glob("/tmp/vpdf/*.pdf")):
-    d = fitz.open(f)
-    print(f"### {f} pages={len(d)}")
-    for i, pg in enumerate(d):
-        words = pg.get_text("words")
-        codes = [w for w in words if CODE.search(w[4])]
-        dr = pg.get_drawings()
-        fills = [x for x in dr if x.get("fill")]
-        imgs = pg.get_images()
-        print(f"  p{i} size={pg.rect.width:.0f}x{pg.rect.height:.0f} codes={len(codes)} fills={len(fills)} imgs={len(imgs)}")
-        if codes[:3]:
-            print("    ej:", [(w[4], round(w[0]), round(w[1])) for w in codes[:6]])
-            # rectángulos rellenos cerca del primer código
-            w = codes[0]
-            near = [x for x in fills if abs(x["rect"].x0 - w[0]) < 80 and abs(x["rect"].y0 - w[1]) < 80]
-            print("    fills cerca:", [(tuple(round(c, 3) for c in x["fill"]), [round(v) for v in x["rect"]]) for x in near[:6]])
-for f, pages in [("/tmp/vpdf/CC266-Game_Color-NewIC.pdf", [0, 1, 2]), ("/tmp/vpdf/CC329-R00-Model-Color-NewIC.pdf", [0, 1])]:
-    d = fitz.open(f)
-    for p in pages:
-        if p < len(d):
-            pix = d[p].get_pixmap(dpi=60)
-            print(f"IMG {f.split('/')[-1]} p{p} " + base64.b64encode(pix.tobytes("jpeg", jpg_quality=70)).decode())
+import json, urllib.request, collections
+UA = {"User-Agent": "Mozilla/5.0"}
+allp = []
+for page in range(1, 40):
+    try:
+        b = urllib.request.urlopen(urllib.request.Request(f"https://vallejocolors.com/products.json?limit=250&page={page}", headers=UA), timeout=60).read()
+    except Exception as e:
+        print("ERR", page, e); break
+    ps = json.loads(b).get("products", [])
+    if not ps: break
+    allp += ps
+print("TOTAL", len(allp))
+print("TYPES", collections.Counter(p.get("product_type") for p in allp).most_common(60))
+print("VENDORS", collections.Counter(p.get("vendor") for p in allp).most_common(10))
+for p in allp[:12]:
+    v = (p.get("variants") or [{}])[0]
+    print("EJ", json.dumps({"title": p["title"], "type": p.get("product_type"), "tags": p.get("tags")[:12], "sku": v.get("sku"), "handle": p["handle"], "opts": [o.get("name") for o in p.get("options", [])], "nvar": len(p.get("variants", [])), "img": len(p.get("images", []))}, ensure_ascii=False))
+tm = [p for p in allp if "77.1" in json.dumps(p.get("variants"))][:3]
+for p in tm:
+    print("TMM", p["title"], [(v.get("sku"), v.get("title")) for v in p["variants"][:4]], p.get("product_type"), p.get("tags")[:10])
+gc = [p for p in allp if "72.005" in json.dumps(p.get("variants")) or "Moon Yellow" in p["title"]][:3]
+for p in gc:
+    print("GC", p["title"], [(v.get("sku"), v.get("title")) for v in p["variants"][:4]], p.get("product_type"), p.get("tags")[:15])
