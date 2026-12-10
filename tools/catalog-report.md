@@ -1,11 +1,11 @@
 # Catálogo de pinturas
 
-Total: **8362** pinturas · generado 2026-12-07
+Total: **8920** pinturas · generado 2026-12-10
 
 | Marca | Pinturas | Fuente |
 |---|---:|---|
 | AK Interactive | 1654 | tienda oficial + datos abiertos |
-| Vallejo | 938 | tienda oficial + datos abiertos |
+| Vallejo | 1496 | tienda oficial + datos abiertos |
 | The Army Painter | 783 | tienda oficial + datos abiertos |
 | Mr. Hobby | 668 | datos abiertos |
 | Citadel | 632 | datos abiertos |
@@ -173,30 +173,35 @@ Total: **8362** pinturas · generado 2026-12-07
 
 ## Vallejo
 
-- Model Air: 198
-- Model Color: 177
-- Arte Deco: 114
-- Game Color: 100
-- Xpress Color: 49
-- Panzer Aces: 45
-- Mecha Color: 44
-- Premium Airbrush Color: 42
-- Nocturna Models: 30
-- Weathering FX: 26
-- Game Air (old formula) (descontinuada): 23
-- Surface Primer: 16
-- Metal Color: 15
-- Wash FX: 11
-- Game Color Special FX: 10
-- Hobby Paint: 10
-- Xpress Color Intense: 8
+- Model Air: 267
+- Model Color: 222
+- Game Color: 156
+- Arte Deco: 99
+- True Metallic Metal: 80
+- Mecha Color: 76
+- Squidmar Color: 72
+- Auxiliary Products: 61
+- Premium Color: 60
+- Xpress Color: 59
+- Game Air: 50
+- Diorama FX: 45
+- Panzer Aces: 41
+- Hobby Paint: 34
+- Pigment FX: 30
+- Nocturna Models: 29
+- Weathering FX: 28
+- Primers: 21
+- Metal Color: 19
+- Wash FX: 18
+- Game Air (old formula) (descontinuada): 8
+- Liquid Metal: 8
 - Arte Deco Colores Fluoresecents: 7
-- Game Color Wash: 7
-- Liquid Gold: 5
-- Game Air: 1
+- Surface Primer: 3
+- Game Color Wash: 2
+- Xpress Color Intense: 1
 
 ## Calidad del color
 
-- Medido (datos abiertos o muestra oficial): 6941
-- Estimado de la foto del producto: 1300
-- Típico según el nombre (aproximado): 121
+- Medido (datos abiertos o muestra oficial): 7162
+- Estimado de la foto del producto: 1582
+- Típico según el nombre (aproximado): 176

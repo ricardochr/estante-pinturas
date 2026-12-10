@@ -1,19 +1,19 @@
 # Validación de colores
 
-Pinturas: 8362. Comparadas con paintdex y miniature-paints (ΔE2000).
+Pinturas: 8920. Comparadas con paintdex y miniature-paints (ΔE2000).
 
 | Estado | Pinturas |
 |---|---:|
-| Coincide con otra fuente (<10) | 19 |
-| Diferencia moderada (10–20) | 24 |
+| Coincide con otra fuente (<10) | 43 |
+| Diferencia moderada (10–20) | 37 |
 | Se contradice (>20) | 10 |
-| Sin segunda fuente | 8308 |
-| Sin color | 1 |
+| Sin segunda fuente | 8818 |
+| Sin color | 12 |
 
-Color que contradice el nombre: 901
+Color que contradice el nombre: 942
 No se parece a ninguna fuente: 0
 Marcadas como dudosas en la app: 0
-Estimaciones reemplazadas por una medición de los datos abiertos: 1
+Estimaciones reemplazadas por una medición de los datos abiertos: 16
 Conservadas porque encajan con su nombre y la única fuente en contra no: 0
 Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente sí: 0
 
@@ -48,7 +48,7 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 | Tamiya | 0 | 0 | 0 | 329 | 0 |
 | The Army Painter | 0 | 0 | 0 | 783 | 0 |
 | Turbo Dork | 0 | 0 | 0 | 40 | 0 |
-| Vallejo | 1 | 1 | 0 | 936 | 0 |
+| Vallejo | 25 | 14 | 0 | 1446 | 11 |
 | Warcolours | 0 | 0 | 0 | 178 | 0 |
 
 ## Se contradicen (las 200 peores)
