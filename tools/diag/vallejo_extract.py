@@ -29,7 +29,9 @@ for f in sorted(glob.glob("/tmp/vpdf/*.pdf")):
             r = fitz.Rect(info["bbox"])
             if 12 <= r.width <= 90 and 10 <= r.height <= 70:
                 boxes.append(r)
-        if not boxes:
+        boxes_big = [fitz.Rect(i["bbox"]) for i in pg.get_image_info() if fitz.Rect(i["bbox"]).width > 90]
+        boxes_big += [fitz.Rect(dr["rect"]) for dr in pg.get_drawings() if dr.get("fill") is not None and dr["rect"].width > 90 and dr["rect"].height > 70 and dr.get("fill") not in ((1, 1, 1), (1.0, 1.0, 1.0))]
+        if not boxes and not boxes_big:
             continue
         pix = pg.get_pixmap(dpi=DPI)
         for w in codes:
@@ -42,8 +44,15 @@ for f in sorted(glob.glob("/tmp/vpdf/*.pdf")):
                     if best is None or score < best[0]:
                         best = (score, r)
             if not best:
-                continue
-            r = best[1]
+                # Muestras que son parte de una imagen grande: la caja se estima justo encima del código
+                big = [im for im in boxes_big if im.contains(fitz.Point(w[0] + 6, w[1] - 8))]
+                if not big:
+                    continue
+                r = fitz.Rect(w[0], w[1] - 22, w[0] + 26, w[1] - 3)
+                kind = "img"
+            else:
+                r = best[1]
+                kind = "box"
             # Centro de la caja (40 % del ancho y del alto)
             x0, x1 = r.x0 + r.width * 0.3, r.x1 - r.width * 0.3
             y0, y1 = r.y0 + r.height * 0.3, r.y1 - r.height * 0.3
@@ -55,19 +64,26 @@ for f in sorted(glob.glob("/tmp/vpdf/*.pdf")):
             if not px:
                 continue
             rgb = tuple(int(statistics.median(c[i] for c in px)) for i in range(3))
-            hits[code].append(("#%02X%02X%02X" % rgb, fname, pi))
+            hits[code].append(("#%02X%02X%02X" % rgb, fname, pi, kind))
             # Nombre: palabras de la línea siguiente, dentro del ancho de la caja
             line_y = w[3]
             nm = [x for x in words if line_y - 1 <= x[1] <= line_y + 9 and r.x0 - 3 <= x[0] < r.x1 + 2 and not CODE.match(x[4])]
             nm.sort(key=lambda x: x[0])
             if nm:
                 names[code][" ".join(x[4] for x in nm)] += 1
+def med(hs):
+    return "#%02X%02X%02X" % tuple(int(statistics.median(int(h[0][1 + 2 * i:3 + 2 * i], 16) for h in hs)) for i in range(3))
+
 out = {}
 for code, hs in sorted(hits.items()):
+    bysrc = collections.defaultdict(list)
+    for h in hs:
+        bysrc[h[1]].append(h)
+    per = {src: {"hex": med(l), "n": len(l), "kind": sorted({x[3] for x in l})} for src, l in bysrc.items()}
     labs = collections.Counter(h[0] for h in hs)
     # Mediana por canal entre todas las apariciones (más estable que la moda con degradados)
     rgb = tuple(int(statistics.median(int(h[0][1 + 2 * i:3 + 2 * i], 16) for h in hs)) for i in range(3))
-    out[code] = {"hex": "#%02X%02X%02X" % rgb, "total": len(hs), "vals": list(labs)[:5],
+    out[code] = {"hex": "#%02X%02X%02X" % rgb, "total": len(hs), "vals": list(labs)[:5], "per": per,
                  "src": sorted({f"{h[1]}:p{h[2]}" for h in hs})[:4],
                  "name": names[code].most_common(1)[0][0] if names[code] else ""}
 print("JSONSTART")
