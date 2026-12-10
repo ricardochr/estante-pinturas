@@ -795,6 +795,35 @@ def keep_previous(items, path, brands, brand_of, min_ratio=0.5):
     return kept
 
 
+def keep_previous_lines(items, path, brands, min_ratio=0.5, min_old=10):
+    """Para las marcas dadas, las líneas que tenían al menos min_old pinturas y ahora tienen menos de
+    min_ratio de ellas recuperan las pinturas anteriores que faltan (por código, o por nombre si no hay código)."""
+    if not os.path.exists(path):
+        return []
+    try:
+        prev = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return []
+    bs = set(brands)
+    old = Counter((r[0], r[1]) for r in prev if r[0] in bs)
+    new = Counter((r[0], r[1]) for r in items if r[0] in bs)
+    lost = [k for k, n in old.items() if n >= min_old and new[k] < n * min_ratio]
+    if not lost:
+        return []
+    have = {(r[0], key_code_row(r)) for r in items}
+    added = 0
+    for r in prev:
+        if (r[0], r[1]) in lost and (r[0], key_code_row(r)) not in have:
+            items.append(r)
+            have.add((r[0], key_code_row(r)))
+            added += 1
+    return [f"{b} / {l}" for b, l in lost] + [f"({added} pinturas)"]
+
+
+def key_code_row(r):
+    return re.sub(r"[^A-Z0-9]", "", (r[3] or "").upper()) or "N:" + norm(r[2])
+
+
 def build(args):
     src = load_sources(args)
     store = {
@@ -989,6 +1018,16 @@ def build(args):
     # 4b) Si la tienda de una marca falló (bloqueo, 401, caída), se conserva lo que había en el catálogo anterior
     #     en vez de publicar la marca vacía o recortada
     kept_brands = keep_previous(final, OUT, list(store), lambda r: r[0])
+    # Una tienda que no devolvió nada (cambió de dirección, 404) es una falla aunque los datos abiertos
+    # rellenen la marca: se conserva la marca completa del catálogo anterior
+    failed = [b for b, rs in store.items() if not rs and b not in kept_brands]
+    if failed:
+        kept_brands += keep_previous(final, OUT, failed, lambda r: r[0], min_ratio=10.0)
+    # Y por línea: una línea que se vació o perdió más de la mitad recupera las pinturas que tenía
+    lines_kept = keep_previous_lines(final, OUT, [b for b in store if b not in kept_brands])
+    if lines_kept:
+        print(f"Líneas conservadas del catálogo anterior: {lines_kept}")
+        final.sort(key=lambda x: (x[0].lower(), x[1].lower(), x[2].lower()))
     if kept_brands:
         print(f"Marcas conservadas del catálogo anterior (su tienda no respondió bien): {kept_brands}")
         final.sort(key=lambda x: (x[0].lower(), x[1].lower(), x[2].lower()))
