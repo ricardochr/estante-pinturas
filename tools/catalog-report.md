@@ -1,12 +1,12 @@
 # Catálogo de pinturas
 
-Total: **8920** pinturas · generado 2026-12-10
+Total: **8922** pinturas · generado 2026-12-15
 
 | Marca | Pinturas | Fuente |
 |---|---:|---|
 | AK Interactive | 1654 | tienda oficial + datos abiertos |
 | Vallejo | 1496 | tienda oficial + datos abiertos |
-| The Army Painter | 783 | tienda oficial + datos abiertos |
+| The Army Painter | 785 | tienda oficial + datos abiertos |
 | Mr. Hobby | 668 | datos abiertos |
 | Citadel | 632 | datos abiertos |
 | Scale75 | 557 | tienda oficial + datos abiertos |
@@ -146,7 +146,7 @@ Total: **8920** pinturas · generado 2026-12-10
 ## The Army Painter
 
 - Warpaints Fanatic: 166
-- Warpaints Air: 104
+- Warpaints Air: 106
 - Speedpaint 2.0: 91
 - Warpaints Historical: 85
 - Warpaints: 62
@@ -169,7 +169,7 @@ Total: **8920** pinturas · generado 2026-12-10
 - Metallic Colours Paint Set: 1
 - Speedpaint Set: 1
 - Warpaints Wash: 1
-- Pinturas con color estimado de la foto: 93
+- Pinturas con color estimado de la foto: 95
 
 ## Vallejo
 
@@ -203,5 +203,5 @@ Total: **8920** pinturas · generado 2026-12-10
 ## Calidad del color
 
 - Medido (datos abiertos o muestra oficial): 7162
-- Estimado de la foto del producto: 1582
+- Estimado de la foto del producto: 1584
 - Típico según el nombre (aproximado): 176

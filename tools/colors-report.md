@@ -1,13 +1,13 @@
 # Validación de colores
 
-Pinturas: 8920. Comparadas con paintdex y miniature-paints (ΔE2000).
+Pinturas: 8922. Comparadas con paintdex y miniature-paints (ΔE2000).
 
 | Estado | Pinturas |
 |---|---:|
 | Coincide con otra fuente (<10) | 43 |
 | Diferencia moderada (10–20) | 37 |
 | Se contradice (>20) | 10 |
-| Sin segunda fuente | 8818 |
+| Sin segunda fuente | 8820 |
 | Sin color | 12 |
 
 Color que contradice el nombre: 942
@@ -46,7 +46,7 @@ Corregidas con la fuente porque el catálogo no encaja con el nombre y la fuente
 | Reaper | 0 | 0 | 0 | 438 | 0 |
 | Scale75 | 0 | 0 | 0 | 557 | 0 |
 | Tamiya | 0 | 0 | 0 | 329 | 0 |
-| The Army Painter | 0 | 0 | 0 | 783 | 0 |
+| The Army Painter | 0 | 0 | 0 | 785 | 0 |
 | Turbo Dork | 0 | 0 | 0 | 40 | 0 |
 | Vallejo | 25 | 14 | 0 | 1446 | 11 |
 | Warcolours | 0 | 0 | 0 | 178 | 0 |

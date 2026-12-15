@@ -1,6 +1,6 @@
 # Validación de sets
 
-Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
+Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 
 ## Por revisar o parciales
 
@@ -680,7 +680,6 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - AK Interactive — SODA VENDING MACHINE SETS 1 (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — SOFT SMOOTH SPONGE – SANDING SET 4 UNITS (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — SPECIAL BOX FULL RANGE ABT 502 OILS (Tienda oficial): solo 0 pinturas reconocidas
-- AK Interactive — SPECIAL BOX FULL RANGE QUICK MARKERS (34 units) (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — SPECIAL BOX FULL RANGE THE INKS (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — SPECIAL BOX PLAYMARKERS (34 units) (Tienda oficial): solo 1 pinturas reconocidas
 - AK Interactive — SPECIAL BOX RC MARKERS FULL RANGE – 51 units (Tienda oficial): solo 0 pinturas reconocidas
@@ -796,6 +795,7 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - Ammo by Mig — German Trains WWII 1943-1945. DR Paint Set AMMOR1017 Ammo (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Ammo by Mig — Green Colors Filter Set Mig Productions P265 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Ammo by Mig — Green Mechas Colours Set Ammo A.MIG-7149 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
+- Ammo by Mig — Hataka Blue Line MiG-29A/UB 4-Colour Scheme Paint Set HTK-BS105 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Ammo by Mig — IAF Desert Colours Paint Sets Ammo ATOM-20938 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Ammo by Mig — IAF Desert Colours Set Ammo A.MIG-7200 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Ammo by Mig — IDF Uniforms Paint Set Ammo A.MIG-7030 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
@@ -888,6 +888,7 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - Citadel — Warhammer Shadespire Game Baord First Set - JYS79 (www.tistaminis.com): solo 0 pinturas reconocidas
 - Citadel — Warhammer Shadespire Hedkrakka's Madmob Expansion Pack JYS19 (www.tistaminis.com): solo 0 pinturas reconocidas
 - Citadel — Warhammer Shadespire Skaven Dice Pack JYS19 (www.tistaminis.com): solo 0 pinturas reconocidas
+- Citadel — Warhammer Space Marines Primaris Jump Pack Assault Intercessors Well Painted JYS89 (www.tistaminis.com): solo 0 pinturas reconocidas
 - Citadel — Warhammer Space Wolves Jump Pack Captain Well Painted JYS69 (www.tistaminis.com): solo 0 pinturas reconocidas
 - Citadel — Warhammer Space Wolves Primaris Ancient Pack Leader Well Painted A13 (www.tistaminis.com): solo 0 pinturas reconocidas
 - DSPIAE — DSPIAE Acrylic Sanding Pad Set-Azure PT-SP10 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
@@ -1201,7 +1202,6 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - The Army Painter — Exalted Paint Collection (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Fowl Moon Stalker Bundle (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — GameMaster: Adventure Starter Role-playing Paint Set (Tienda oficial): solo 1 pinturas reconocidas
-- The Army Painter — GameMaster: Dungeons & Cavern Core Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — GameMaster: Wandering Monsters Role-playing Paint Set (Tienda oficial): solo 1 pinturas reconocidas
 - The Army Painter — GameMaster: Wilderness Adventure Role-playing Paint Set Combo (Tienda oficial): solo 1 pinturas reconocidas
 - The Army Painter — GameMaster: Wilderness Adventures Paint Set (Tienda oficial): solo 0 pinturas reconocidas
@@ -1305,6 +1305,8 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - The Army Painter — WARPAINTS: SPEEDPAINT MEGA SET 2.0 - 50 COLOURS New (www.tistaminis.com): solo 1 pinturas reconocidas
 - The Army Painter — WARPAINTS: SPEEDPAINT MOST WANTED SET 2.0 (www.tistaminis.com): solo 0 pinturas reconocidas
 - The Army Painter — WARPAINTS: SPEEDPAINT STARTER SET 2.0 (www.tistaminis.com): solo 0 pinturas reconocidas
+- The Army Painter — Warpaints Air 6-pack – Black (Tienda oficial): solo 1 pinturas reconocidas
+- The Army Painter — Warpaints Air 6-pack – White (Tienda oficial): solo 1 pinturas reconocidas
 - The Army Painter — Warpaints Air Complete Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Air Mega Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — Warpaints Air Most Wanted Set (Tienda oficial): solo 0 pinturas reconocidas
@@ -1326,7 +1328,6 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - The Army Painter — Warpaints Fanatic: Washes Paint Set (Tienda oficial): solo 2 pinturas reconocidas
 - The Army Painter — Warpaints: Starter Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - The Army Painter — World Eaters Bundle (Tienda oficial): solo 0 pinturas reconocidas
-- The Army Painter — Zombicide Black Plague Paint Set (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — 3D Glasses Full Case (6 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — 3D Glasses Half Case (3 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — 4D Glasses Full Case (6 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
@@ -1412,7 +1413,6 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - Turbo Dork — Hotline Half Case (3 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — Ice To Never Full Case (6 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — Ice To Never Half Case (3 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
-- Turbo Dork — Jolly Lark: Batch Painting Kit: 10 Handles & Accessories (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — JumpStart Kit (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — Laserface Full Case (6 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
 - Turbo Dork — Laserface Half Case (3 Count for Retailers) (Tienda oficial): solo 0 pinturas reconocidas
@@ -1565,7 +1565,6 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1329.
 - Vallejo — Vallejo Metal Color Set – Jet Exhaust 77.602 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Metal Color Set – Metallic Panel 77.601 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Metal Colour - Aluminium Dope 4 Colour Acrylic Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
-- Vallejo — Vallejo Metal Colour - Engine 4 Colour Acrylic Paint Set (www.gameology.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Model Air Metallic Colours 8 Colour Paint Set (www.gameology.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set British Caunter Colors 1940-41  71.211 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Building  71.192 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
