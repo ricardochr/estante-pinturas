@@ -371,6 +371,8 @@ fun EntrySheet(
     equivalents: List<com.ricardochr.estantepinturas.MainViewModel.Equivalent>? = null,
     onSaveThin: (String) -> Unit = {},
     bslCatalog: List<Paint>? = null,
+    setsOf: List<PaintSet> = emptyList(),
+    onOpenSet: (PaintSet) -> Unit = {},
 ) {
     var projectMenu by remember { mutableStateOf(false) }
     var thin by remember { mutableStateOf(entry?.thin ?: "") }
@@ -531,6 +533,7 @@ fun EntrySheet(
                     MixSection(paint.argb.toInt(), mixes, onOpenSimilar)
                 }
             }
+            if (setsOf.isNotEmpty()) SetsOfPaintSection(setsOf, inventory, onOpenSet)
             if (bslCatalog != null) BslSection(paint, bslCatalog, inventory, onOpenSimilar)
             if (bslCatalog != null) EquivalenceSection(paint, bslCatalog, inventory, onOpenSimilar)
             Row(verticalAlignment = Alignment.CenterVertically) {

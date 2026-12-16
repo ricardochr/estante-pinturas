@@ -52,10 +52,10 @@ import com.ricardochr.estantepinturas.queryWords
 
 /** Sets de pinturas de las tiendas: cuáles de sus pinturas ya tienes y cuáles te faltan. */
 @Composable
-fun SetsScreen(vm: MainViewModel, onClose: () -> Unit, onOpenPaint: (Paint) -> Unit, say: (String) -> Unit) {
+fun SetsScreen(vm: MainViewModel, onClose: () -> Unit, onOpenPaint: (Paint) -> Unit, say: (String) -> Unit, initialOpen: String? = null) {
     var query by rememberSaveable { mutableStateOf("") }
     var brand by rememberSaveable { mutableStateOf<String?>(null) }
-    var openKey by rememberSaveable { mutableStateOf<String?>(null) }
+    var openKey by rememberSaveable { mutableStateOf(initialOpen) }
     var creating by remember { mutableStateOf(false) }
     val all = vm.allSets
     val mine = remember(vm.owned, vm.byId) { ownedBrandCounts(vm) }

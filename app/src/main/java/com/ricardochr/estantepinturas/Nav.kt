@@ -30,6 +30,8 @@ sealed class Screen(val key: String) {
     data class Storage(val spotId: String?, val findPaintId: String?, val placingPaintId: String?) :
         Screen("storage|" + enc(spotId) + "|" + enc(findPaintId) + "|" + enc(placingPaintId))
     data class LiveFind(val paintId: String) : Screen("livefind|" + enc(paintId))
+    /** Sets de pinturas abiertos directamente en uno (su uid). */
+    data class SetOpen(val uid: String) : Screen("set|" + enc(uid))
 
     companion object {
         // Perezoso: si se armara al cargar la clase, las pantallas todavía no existirían (quedarían en null)
@@ -44,6 +46,7 @@ sealed class Screen(val key: String) {
                 "project" -> at(1)?.let { Project(it) }
                 "storage" -> Storage(at(1), at(2), at(3))
                 "livefind" -> at(1)?.let { LiveFind(it) }
+                "set" -> at(1)?.let { SetOpen(it) }
                 else -> null
             }
         }

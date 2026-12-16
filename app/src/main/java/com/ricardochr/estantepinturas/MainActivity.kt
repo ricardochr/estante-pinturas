@@ -379,6 +379,8 @@ private fun App(vm: MainViewModel = viewModel()) {
             inventory = remember(vm.owned, vm.byId) { vm.owned.values.filter { it.qty > 0 }.mapNotNull { vm.byId[it.paintId] } },
             onOpenWheel = { editing = null; nav.open(Screen.Wheel(p.id)) },
             bslCatalog = remember(vm.catalog, vm.extra) { vm.extra + vm.catalog },
+            setsOf = remember(p.id, vm.allSets) { vm.allSets.filter { p.id in it.paintIds }.sortedWith(compareBy({ !it.custom }, { it.paintIds.size }, { it.name })) },
+            onOpenSet = { st -> editing = null; nav.open(Screen.SetOpen(st.uid)) },
             onFixColor = { hx ->
                 vm.fixColor(p.id, hx)
                 editing = vm.byId[p.id]
@@ -648,6 +650,7 @@ private fun OverlayScreen(
         )
         Screen.Shopping -> ShoppingScreen(vm, onClose = close, onOpenPaint = onOpenPaint, say = say)
         Screen.Sets -> com.ricardochr.estantepinturas.ui.SetsScreen(vm, onClose = close, onOpenPaint = onOpenPaint, say = say)
+        is Screen.SetOpen -> com.ricardochr.estantepinturas.ui.SetsScreen(vm, onClose = close, onOpenPaint = onOpenPaint, say = say, initialOpen = screen.uid)
         Screen.Light -> com.ricardochr.estantepinturas.ui.LightScreen(
             projects = vm.projects,
             byId = vm.byId,

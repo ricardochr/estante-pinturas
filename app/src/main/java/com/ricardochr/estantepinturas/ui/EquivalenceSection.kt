@@ -106,3 +106,44 @@ private fun EquivalentRow(e: ResolvedEquivalent, owned: Boolean, onOpen: (Paint)
         if (owned) Text(tr("La tienes"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
     }
 }
+
+/** Ficha de una pintura: los sets que la traen, con cuántas de sus pinturas tienes. Tocar uno lo abre. */
+@Composable
+fun SetsOfPaintSection(sets: List<PaintSet>, inventory: List<Paint>, onOpenSet: (PaintSet) -> Unit) {
+    val owned = remember(inventory) { inventory.map { it.id }.toHashSet() }
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text(
+            if (sets.size == 1) tr("Viene en este set") else tr("Viene en {} sets", sets.size),
+            style = MaterialTheme.typography.titleSmall,
+        )
+        sets.forEach { s ->
+            val have = s.paintIds.count { it in owned }
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(10.dp))
+                    .clickable { onOpenSet(s) }
+                    .padding(vertical = 6.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                Column(Modifier.weight(1f)) {
+                    Text(s.name, style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    Text(
+                        listOf(s.brand, s.code).filter { it.isNotBlank() }.joinToString(" · ") +
+                            (if (s.custom) " · " + tr("tuyo") else ""),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+                Text(
+                    if (have == s.paintIds.size) tr("Completo") else tr("{} de {}", have, s.paintIds.size),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = if (have == s.paintIds.size) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
