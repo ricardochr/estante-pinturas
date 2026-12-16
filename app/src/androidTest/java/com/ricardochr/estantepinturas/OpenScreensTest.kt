@@ -95,6 +95,13 @@ class OpenScreensTest {
         rule.waitForIdle()
         tool("Sistema BSL")
         rule.waitUntil(10_000) { rule.onAllNodesWithText("Familias").fetchSemanticsNodes().isNotEmpty() }
+        // Los sistemas oficiales se pueden elegir por marca
+        rule.onNodeWithText("Sistemas oficiales").assertExists()
+        rule.onNodeWithText("Vallejo TMM").performClick()
+        rule.waitForIdle()
+        rule.onNodeWithText("Vallejo True Metallic Metal · BSL").assertExists()
+        rule.onNodeWithText("Vallejo").performClick()
+        rule.waitForIdle()
         rule.onNodeWithText("Tríadas").performClick()
         rule.waitForIdle()
         rule.onNodeWithText("Solo completas").performClick()

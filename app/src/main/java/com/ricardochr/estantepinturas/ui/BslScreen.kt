@@ -1,4 +1,4 @@
-@file:OptIn(ExperimentalMaterial3Api::class)
+@file:OptIn(ExperimentalMaterial3Api::class, androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 
 package com.ricardochr.estantepinturas.ui
 
@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -74,7 +75,8 @@ fun BslScreen(vm: MainViewModel, onClose: () -> Unit, onOpenPaint: (Paint) -> Un
         value = withContext(Dispatchers.Default) { triadSystemsFor(owned, catalog) }
     }
     var systemId by rememberSaveable { mutableStateOf<String?>(null) }
-    val system = systems.firstOrNull { it.id == systemId } ?: systems.firstOrNull()
+    // Por defecto el BSL oficial de Vallejo; si no, el primero
+    val system = systems.firstOrNull { it.id == systemId } ?: systems.firstOrNull { it.id == VALLEJO_BSL.id } ?: systems.firstOrNull()
     var tab by rememberSaveable { mutableIntStateOf(0) }
     var onlyComplete by rememberSaveable { mutableStateOf(false) }
 
@@ -103,14 +105,20 @@ fun BslScreen(vm: MainViewModel, onClose: () -> Unit, onOpenPaint: (Paint) -> Un
                 ) {
                     item {
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            if (systems.size > 1) {
-                                Text(tr("Marca"), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    systems.forEach { s ->
+                            // Tres grupos, cada uno en filas que se acomodan (nada queda escondido a un lado)
+                            val groups = listOf(
+                                tr("Sistemas oficiales") to systems.filter { it.official },
+                                tr("Por marca (calculado por color)") to systems.filter { !it.official && !it.id.startsWith("mix-") },
+                                tr("Combinando tus marcas") to systems.filter { it.id.startsWith("mix-") },
+                            ).filter { it.second.isNotEmpty() }
+                            groups.forEach { (label, list) ->
+                                Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    list.forEach { sys ->
                                         FilterChip(
-                                            s.id == system.id,
-                                            { systemId = s.id; onlyComplete = false },
-                                            label = { Text(trData(s.brand) + if (s.official) "" else " *") },
+                                            sys.id == system.id,
+                                            { systemId = sys.id; onlyComplete = false },
+                                            label = { Text(trData(sys.brand)) },
                                         )
                                     }
                                 }
