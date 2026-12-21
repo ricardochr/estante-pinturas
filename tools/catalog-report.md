@@ -1,10 +1,10 @@
 # Catálogo de pinturas
 
-Total: **8922** pinturas · generado 2026-12-15
+Total: **8921** pinturas · generado 2026-12-21
 
 | Marca | Pinturas | Fuente |
 |---|---:|---|
-| AK Interactive | 1654 | tienda oficial + datos abiertos |
+| AK Interactive | 1653 | tienda oficial + datos abiertos |
 | Vallejo | 1496 | tienda oficial + datos abiertos |
 | The Army Painter | 785 | tienda oficial + datos abiertos |
 | Mr. Hobby | 668 | datos abiertos |
@@ -38,7 +38,7 @@ Total: **8922** pinturas · generado 2026-12-15
 - Figures: 75
 - Air: 72
 - 3rd Gen Afv: 64
-- Dual Exo: 56
+- Dual Exo: 55
 - Oils: 52
 - Real Colors - Air: 48
 - Enamel Effects: 41
@@ -84,7 +84,7 @@ Total: **8922** pinturas · generado 2026-12-15
 - Auxiliary (3rd Gen): 1
 - Real Colors - Modern: 1
 - Standard (3rd Gen): 1
-- Pinturas con color estimado de la foto: 675
+- Pinturas con color estimado de la foto: 674
 
 ## DSPIAE
 
@@ -203,5 +203,5 @@ Total: **8922** pinturas · generado 2026-12-15
 ## Calidad del color
 
 - Medido (datos abiertos o muestra oficial): 7162
-- Estimado de la foto del producto: 1584
+- Estimado de la foto del producto: 1583
 - Típico según el nombre (aproximado): 176

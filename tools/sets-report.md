@@ -1,6 +1,6 @@
 # Validación de sets
 
-Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
+Sets publicados: 768 — ok 413, parcial 34, revisar 321. Descartados: 1319.
 
 ## Por revisar o parciales
 
@@ -185,10 +185,10 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - **Mr. Hobby — Gundam Pouring Ink Marker Set** (4/3, www.gapgames.com.au): Anuncia 3 pinturas y se reconocieron 4: puede incluir alguna que no viene
 - **Mr. Hobby — Imperial Japanese Army Tank Late Camouflage Color Set Mr Hobby CS663** (3/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **P3 — Paints - Full Bundle** (93/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Pro Acryl — 24 Colour Base Set** (16/24, www.thecombatcompany.com): Anuncia 24 pinturas; solo se reconocieron 16
 - **Pro Acryl — Metallic Set Expansion** (6/9, www.thecombatcompany.com): Anuncia 9 pinturas; solo se reconocieron 6
 - **Pro Acryl — PRO Acryl Expansion Set #2 - Transparents!** (10/9, Tienda oficial): Anuncia 9 pinturas y se reconocieron 10: puede incluir alguna que no viene
 - **Pro Acryl — PRO Acryl Expansion Set #3** (8/9, Tienda oficial): Trae 9 pinturas; se reconocieron 8 (faltan 1 en el catálogo)
-- **Pro Acryl — Pro Acryl Sets - 24 Colour Base Set – 24 Colors** (16/24, www.gapgames.com.au): Anuncia 24 pinturas; solo se reconocieron 16
 - **Scale75 — AMBUSH paint set** (3/4, Tienda oficial): Trae 4 pinturas; se reconocieron 3 (faltan 1 en el catálogo)
 - **Scale75 — Drop and Paints - Back To Black Paint Set** (8/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Scale75 — Drop and Paints - Blue Moon 2 Paint Set** (8/2, www.gapgames.com.au): Anuncia 2 pinturas y se reconocieron 8: puede incluir alguna que no viene
@@ -274,7 +274,10 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - **Vallejo — Mecha Color – Basic Case** (80/57, Tienda oficial): Anuncia 57 pinturas y se reconocieron 80: puede incluir alguna que no viene
 - **Vallejo — Medieval Colors Model Color Paint Set 70.142** (16/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Mega Set** (72/48, Tienda oficial): Anuncia 48 pinturas y se reconocieron 72: puede incluir alguna que no viene
+- **Vallejo — Metal Colour Metallic Panel Paint Set (4x32ml) 77.601** (3/4, scalemodelshop.co.uk): Trae 4 pinturas; se reconocieron 3 (faltan 1 en el catálogo)
+- **Vallejo — Metal Colour Set – Engine 77.604** (3/4, scalemodelshop.co.uk): Trae 4 pinturas; se reconocieron 3 (faltan 1 en el catálogo)
 - **Vallejo — Mode Air German/Allied WWII Colors Paint Set 71.190** (3/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 3
+- **Vallejo — Model Air Soviet Helicopters Post War Paint Set 71.601** (5/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Model Air Starter Set** (12/2, Tienda oficial): Anuncia 2 pinturas y se reconocieron 12: puede incluir alguna que no viene
 - **Vallejo — Model Color – Combination Case Paint Set 70.254** (80/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Model Colour - German Infantry WWII 6 Colour Set** (5/6, www.gapgames.com.au): Trae 6 pinturas; se reconocieron 5 (faltan 1 en el catálogo)
@@ -302,7 +305,7 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - **Vallejo — Paint Set Middle East Wars (1967s to Present) 71.619** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set Nuclear Submarines 71.611** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set RLM Colors 71.193** (9/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 9
-- **Vallejo — Paint Set Ruins & Rubble 71.214** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Paint Set Ruins & Rubble 71.214** (5/8, scalemodelshop.co.uk): Anuncia 8 pinturas; solo se reconocieron 5
 - **Vallejo — Paint Set Russian Greens (1928s to Present) 71.613** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set Star Fighters 71.612** (7/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set Titanic Colors 71.646** (4/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
@@ -319,6 +322,7 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - **Vallejo — Paint Set WWII USMC Colors Sand Patterns 1942-1945 71.624** (6/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Paint Set Weathering 71.194** (3/16, scalemodelshop.co.uk): Anuncia 16 pinturas; solo se reconocieron 3
 - **Vallejo — Panoceania Model Color Paint Set 70.231** (7/8, scalemodelshop.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
+- **Vallejo — Pigment Set Mud & Sand 73.191** (5/4, scalemodelshop.co.uk): Anuncia 4 pinturas y se reconocieron 5: puede incluir alguna que no viene
 - **Vallejo — Pigments Set Rust & Corrosion 4 x** (4/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Pigments Set Soot & Ashes 4 x** (4/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Pigments Set Stone & Cement 4 x [73192]** (4/?, www.gapgames.com.au): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
@@ -331,12 +335,16 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - **Vallejo — Shasvastii Model Color Paint Set 70.241** (7/8, scalemodelshop.co.uk): Trae 8 pinturas; se reconocieron 7 (faltan 1 en el catálogo)
 - **Vallejo — Squidmar Colour The Essentials Paint Set (30 Colours) 74.303** (29/30, scalemodelshop.co.uk): Trae 30 pinturas; se reconocieron 29 (faltan 1 en el catálogo)
 - **Vallejo — Squidmar Miniatures - Special FX Paint Set** (12/?, www.thecombatcompany.com): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Star Fighters Paint Set (8x18ml) 71.612** (3/8, scalemodelshop.co.uk): Anuncia 8 pinturas; solo se reconocieron 3
+- **Vallejo — Titanic Colours Paint Set (8x17ml) 71.646** (4/8, scalemodelshop.co.uk): Anuncia 8 pinturas; solo se reconocieron 4
 - **Vallejo — True Metallic METAL SAPPHIRE BLUE PAINT SET** (3/4, www.tistaminis.com): Trae 4 pinturas; se reconocieron 3 (faltan 1 en el catálogo)
 - **Vallejo — True Metallic Metal Ancient Copper - 4 Colour Paint Set** (7/4, www.gapgames.com.au): Anuncia 4 pinturas y se reconocieron 7: puede incluir alguna que no viene
 - **Vallejo — True Metallic Metal Ancient Copper Paint Set 77.253** (4/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — True Metallic Metal Case - 80 Colour Paint Set** (80/20, www.gapgames.com.au): Anuncia 20 pinturas y se reconocieron 80: puede incluir alguna que no viene
 - **Vallejo — True Metallic Metal Starter Set 77.272** (12/4, scalemodelshop.co.uk): Anuncia 4 pinturas y se reconocieron 12: puede incluir alguna que no viene
 - **Vallejo — Utility Paint Set WWII & WWIII Model Color Paint Set 70.201** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — WWII German Kriegsmarine Paint Set 71.615** (6/7, scalemodelshop.co.uk): Trae 7 pinturas; se reconocieron 6 (faltan 1 en el catálogo)
+- **Vallejo — WWII US Army Europe & North Africa 1942-1945 Paint Set 71.625** (10/8, scalemodelshop.co.uk): Anuncia 8 pinturas y se reconocieron 10: puede incluir alguna que no viene
 - **Vallejo — WWII US Tank Crew Model Color Paint Set 70.186** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — WWII Wargames – Vehicles Basic Paint Set Paint Set 70.157** (6/2, scalemodelshop.co.uk): Anuncia 2 pinturas y se reconocieron 6: puede incluir alguna que no viene
 - **Vallejo — WWIII American Armour & Infantry Model Color Paint Set 70.220** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
@@ -345,6 +353,7 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - **Vallejo — WWIII Soviet Armour & Infantry Model Color Paint Set 70.221** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Waffen-SS Tank Crew, Kursk 1943 Model Color Paint Set 70.249** (8/3, scalemodelshop.co.uk): Anuncia 3 pinturas y se reconocieron 8: puede incluir alguna que no viene
 - **Vallejo — Wehrmacht Unteroffizier Early War Model Color Paint Set 70.246** (8/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
+- **Vallejo — Winter Weathering Model Colour Paint Set (8x18ml) 70.263** (6/?, scalemodelshop.co.uk): Solo aparece en tiendas minoristas y no dice cuántas pinturas trae
 - **Vallejo — Wizkids Premium Paint Set by Vallejo: Arcane Elements** (3/8, www.gapgames.com.au): Anuncia 8 pinturas; solo se reconocieron 3
 - **Vallejo — Wizkids Premium Paint Set by Vallejo: Fleshtones** (6/8, www.gapgames.com.au): Trae 8 pinturas; se reconocieron 6 (faltan 2 en el catálogo)
 - **Vallejo — Wizkids Premium Paint Set by Vallejo: Wood & Steel** (4/8, www.gapgames.com.au): Anuncia 8 pinturas; solo se reconocieron 4
@@ -619,6 +628,7 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - AK Interactive — DUAL EXO SET 8 – 8A TWINKLE PINK & 8B CHAR’S PINK (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — DUAL EXO SET 9 – 9A RANGER PINK & 9B LASER MAGENTA (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — Dust Effects and White Spirit Set (Tienda oficial): solo 2 pinturas reconocidas
+- AK Interactive — ELECTRIC ROUTER BIT SET (5 PCS.) (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — ENHANCE Roll on a Scroll™ Dice Rolling Mat & 7pc Acrylic Dice Set (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — ESD TWEEZERS SET 6 PCS. (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — EXTINGUISHERS, BOXES AND CANS SET (Tienda oficial): solo 0 pinturas reconocidas
@@ -626,11 +636,11 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - AK Interactive — Eldfall Chronicles Two-Player Starter Set: Empire of Soga vs Helian League (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — F-14D Tomcat SJU-17/A (Mk.14) Ejection seat set / twin(for Tamiya kit) (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — FULL METAL – PLAYMARKER SET (Tienda oficial): solo 2 pinturas reconocidas
-- AK Interactive — FULL RANGE DUAL EXO – 43 references (Tienda oficial): solo 2 pinturas reconocidas
 - AK Interactive — FULL RANGE QUICK GEN (79 COLORS +1 MEDIUM 18ML) (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — Fire! Modern Combat Starter Box – Spanish (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — GARBAGE BOX SET (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — GERMAN CAMOUFLAGE MASK / STENCIL SET 1:48 (Tienda oficial): solo 0 pinturas reconocidas
+- AK Interactive — GLOW PRECISION FLUOR EFFECTS SET (Tienda oficial): solo 0 pinturas reconocidas
 - AK Interactive — German Army Dark Yellow 1943-1945 Colour Set (www.thecombatcompany.com): solo 0 pinturas reconocidas
 - AK Interactive — German Army Pre-WWII Colour Set (www.thecombatcompany.com): solo 2 pinturas reconocidas
 - AK Interactive — German Waffen Soldier 08/09 – German Waffen Soldier Execution Set (Tienda oficial): solo 0 pinturas reconocidas
@@ -796,6 +806,8 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - Ammo by Mig — Green Colors Filter Set Mig Productions P265 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Ammo by Mig — Green Mechas Colours Set Ammo A.MIG-7149 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Ammo by Mig — Hataka Blue Line MiG-29A/UB 4-Colour Scheme Paint Set HTK-BS105 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
+- Ammo by Mig — Hataka Orange Line MiG-29A/UB 4-Colour Scheme Paint Set HTK-CS105 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
+- Ammo by Mig — Hataka Red Line MiG-29A/UB 4-Colour Scheme Paint Set HTK-AS105 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Ammo by Mig — IAF Desert Colours Paint Sets Ammo ATOM-20938 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Ammo by Mig — IAF Desert Colours Set Ammo A.MIG-7200 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Ammo by Mig — IDF Uniforms Paint Set Ammo A.MIG-7030 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
@@ -1539,9 +1551,8 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - Vallejo — VALLEJO: MODEL COLOR MILITARY CASE 80CT (18ML) (www.tistaminis.com): solo 0 pinturas reconocidas
 - Vallejo — VALLEJO: TRUE METALLIC METAL COLOR CASE (www.tistaminis.com): solo 2 pinturas reconocidas
 - Vallejo — Vallejo - Squidmar Color - Mega Set (72) (www.gapgames.com.au): solo 2 pinturas reconocidas
+- Vallejo — Vallejo Aluminium Dope Metal Colour Set 77.603 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Black and White Paint Set 70.151 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
-- Vallejo — Vallejo Eccentric Colors Metal Color Set – Aluminium 77.603 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Vallejo Eccentric Colors Metal Color Set – Engine 77.604 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Face & Skin Tones Paint Set 70.125 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Game Colour - Black Color Set 18ml (www.gameology.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Game Colour - Color BSL System Paint Set (www.gameology.com.au): solo 0 pinturas reconocidas
@@ -1557,37 +1568,30 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - Vallejo — Vallejo Game Colour Fluorescent 18 ml Color Set (www.gameology.com.au): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Game Colour Game Color Wash - 8 Colour Acrylic Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Game Colour Inspiration Colour Set (48 Colours) Acrylic Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
+- Vallejo — Vallejo Game Colour Wash Paint Set (8x18ml) 72.190 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Game Colour: Starter Value 10 Colour Acrylic Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo German Field Grey Uniform Paint Paint Set 70.181 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo German Infantry Paint Set 70.154 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Infantry Basic Paint Set 70.156 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Infinity O-12 Exclusive Miniature 8 Colour Acrylic Paint Set [70239] (www.gapgames.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Metal Color Set – Jet Exhaust 77.602 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Vallejo Metal Color Set – Metallic Panel 77.601 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Metal Colour - Aluminium Dope 4 Colour Acrylic Paint Set (www.gapgames.com.au): solo 0 pinturas reconocidas
+- Vallejo — Vallejo Model Air Building Paint Set (16x18ml) 71.192 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Metallic Colours 8 Colour Paint Set (www.gameology.com.au): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set British Caunter Colors 1940-41  71.211 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Building  71.192 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set DAK Colors 1941-1944  71.207 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set German Colors 1927-1941  71.205 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set German Colors 1940-1945  71.206 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set German WWII Europe & Africa  71.208 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set IDF Army Colors 1957 Present  71.210 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set MERDC Camo colours  71.202 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Paint Basic Colors  71.178 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Paint Bluelight  71.154 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Paint Imperial Japanese Army (IJA)  71.152 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Paint Metallic Effects  71.181 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Paint US Air Corps ETO WWII  71.182 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Paint US Air Corps MTO WWII  71.183 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Paint US Air Corps Pacific WWII  71.184 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Paint USAAF Aircraft  71.185 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Paint USN Aircraft  71.157 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Railway Colors Europe  71.191 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet Air Force VVS 1941 43  71.197 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet Air Force VVS 1943 45  71.198 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet Air Force VVS Pre-War  71.196 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Soviet Helicopters Post War  71.601 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet MiG-21 Fishbed 50-90’s  71.607 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet MiG-23 Flogger 70-90’s  71.606 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet MiG-29 Fulcrum 80’s On  71.605 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
@@ -1595,7 +1599,6 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - Vallejo — Vallejo Model Air Paint Set Soviet Schemes Pt.II 1978-89  71.608 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet Silver Darts 1950-1980  71.610 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet Su-25 Frogfoot 80’s On  71.603 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Model Air Paint Set Soviet Su-27 Flanker 80’s On  71.602 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set Soviet Su-7/17 Fitter to 80’s  71.604 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set US MERDC Desert Colors  71.212 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Model Air Paint Set US Modern Desert Colors  71.209 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
@@ -1640,11 +1643,8 @@ Sets publicados: 757 — ok 411, parcial 31, revisar 315. Descartados: 1328.
 - Vallejo — Vallejo Paint Set Umtarnfarben German ISAF Colors 71.159 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Paint Set WWII RAF Desert [x8] 71.163 (scalemodelshop.co.uk): solo 0 pinturas reconocidas
 - Vallejo — Vallejo Paint Set Winter Weathering 72.220 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Vallejo Pigment Set Dust & Dirt 73.190 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
-- Vallejo — Vallejo Pigment Set Mud & Sand 73.191 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Pigment Set Rust & Corrosion 73.194 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Vallejo Pigment Set Soot & Ashes 73.193 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
-- Vallejo — Vallejo Pigment Set Stone & Cement 73.192 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
+- Vallejo — Vallejo Pigment Set Soot & Ashes 73.193 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
 - Vallejo — Vallejo Pigments Set Dust & Dirt 4 x 35ml [73190] (www.gapgames.com.au): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Rust Stains and Streaking Paint Set 70.183 (scalemodelshop.co.uk): solo 1 pinturas reconocidas
 - Vallejo — Vallejo Rust and Steel Effects Paint Set 70.150 (scalemodelshop.co.uk): solo 2 pinturas reconocidas
